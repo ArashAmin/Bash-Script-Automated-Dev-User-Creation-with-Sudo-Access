@@ -19,7 +19,7 @@ A Bash script to automatically create a developer user with sudo access on Ubunt
 
 
 ## نویسنده
-Arri - SysAdmin در حال یادگیری لینوکس.
+ArashEstakhrian - SysAdmin در حال یادگیری لینوکس.
 
 ## لایسنس
 MIT
